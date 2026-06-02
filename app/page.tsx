@@ -33,7 +33,7 @@ export default function WelcomePage() {
       className="min-h-screen w-full flex items-center justify-center relative overflow-hidden"
       style={{ backgroundColor: '#0f0620' }}
     >
-      <ParticleEffects colors={colors} />
+      <ParticleEffects colors={colors}/>
 
       {/* Animated background orbs - SLOW */}
       <motion.div
@@ -120,7 +120,7 @@ export default function WelcomePage() {
                 left: `${(i / 11) * 100}%`,
               }}
             >
-              ❤️
+              ❤️❤️❤️
             </motion.div>
           ))}
         </div>
@@ -169,7 +169,7 @@ export default function WelcomePage() {
             transition={{ duration: 2, repeat: Infinity }}
             className="ml-2"
           >
-            ✨
+            
           </motion.span>
         </motion.p>
 
@@ -191,11 +191,11 @@ export default function WelcomePage() {
               }}
               style={{
                 top: '50%',
-                left: '50%',
+                left: '36%',
                 transform: `translate(-50%, -50%) rotate(${(i * 360) / 6}deg) translateY(-50px)`,
               }}
             >
-              ✨
+              ✨ ✨ ✨
             </motion.span>
           ))}
         </div>
