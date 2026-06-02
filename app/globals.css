@@ -1,0 +1,315 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Page 1: Welcome - Deep Jewel Tones */
+  --bg-welcome: #0f0620;
+  --text-welcome: #fafaf8;
+  --accent-welcome-1: #ff006e;
+  --accent-welcome-2: #8338ec;
+  --accent-welcome-3: #3a86ff;
+  --accent-welcome-4: #fb5607;
+
+  /* Additional romantic colors */
+  --rose-gold: #b76e79;
+  --burgundy: #800020;
+  --dusty-rose: #c9a0a0;
+  --cream: #f5f1e8;
+  --teal: #008080;
+  --mauve: #9d84b7;
+  --blush: #ffc0cb;
+  --sage: #9caf88;
+
+  /* Page 2: Journey - Multiple Color Accents */
+  --bg-letter: #fef5e7;
+  --text-letter: #2d1b2e;
+  --accent-letter-1: #d4af37;
+  --accent-letter-2: #c0504d;
+  --accent-letter-3: #f77f00;
+  --accent-letter-4: #fcbf49;
+
+  --bg-promises: #f5f1e8;
+  --text-promises: #3d1f1f;
+  --accent-promises-1: #b76e79;
+  --accent-promises-2: #d4af37;
+  --accent-promises-3: #9d84b7;
+  --accent-promises-4: #c9a0a0;
+
+  --bg-reasons: #f0f3ff;
+  --text-reasons: #1a1625;
+  --accent-reasons-1: #e88ba3;
+  --accent-reasons-2: #d8b8e8;
+  --accent-reasons-3: #b8d8f0;
+  --accent-reasons-4: #b8f0d8;
+
+  --bg-memories: #f0f3ff;
+  --text-memories: #1a1625;
+  --accent-memories-1: #e88ba3;
+  --accent-memories-2: #d8b8e8;
+  --accent-memories-3: #b8d8f0;
+  --accent-memories-4: #b8f0d8;
+
+  --bg-gallery: #fef8f3;
+  --text-gallery: #2d1b2e;
+  --accent-gallery-1: #800020;
+  --accent-gallery-2: #d4af37;
+  --accent-gallery-3: #c9a0a0;
+  --accent-gallery-4: #f77f00;
+
+  --bg-timeline: #f5f1e8;
+  --text-timeline: #3d1f1f;
+  --accent-timeline-1: #008080;
+  --accent-timeline-2: #d4af37;
+  --accent-timeline-3: #b76e79;
+  --accent-timeline-4: #9d84b7;
+
+  --bg-puzzle: #0a0e27;
+  --text-puzzle: #ffffff;
+  --accent-puzzle-1: #00ff88;
+  --accent-puzzle-2: #ff006e;
+  --accent-puzzle-3: #00d4ff;
+  --accent-puzzle-4: #ffaa00;
+
+  --bg-celebration: #1a1a2e;
+  --text-celebration: #ffffff;
+  --accent-celebration-1: #ff006e;
+  --accent-celebration-2: #8338ec;
+  --accent-celebration-3: #3a86ff;
+  --accent-celebration-4: #fb5607;
+  --accent-celebration-5: #ffbe0b;
+  --accent-celebration-6: #00ff88;
+
+  --radius: 1rem;
+}
+
+/* SLOW ANIMATIONS FOR WELCOME PAGE */
+@keyframes float-heart-slow {
+  0%, 100% { transform: translateY(0px) translateX(0px); opacity: 0.3; }
+  25% { transform: translateY(-80px) translateX(15px); opacity: 1; }
+  50% { transform: translateY(-160px) translateX(-15px); opacity: 1; }
+  75% { transform: translateY(-240px) translateX(20px); opacity: 0.8; }
+}
+
+@keyframes float-orb-very-slow {
+  0% { transform: translateY(0px) translateX(0px); }
+  33% { transform: translateY(-60px) translateX(40px); }
+  66% { transform: translateY(-30px) translateX(-30px); }
+  100% { transform: translateY(0px) translateX(0px); }
+}
+
+@keyframes breathe-glow-slow {
+  0%, 100% { 
+    box-shadow: 0 0 30px rgba(255, 0, 110, 0.4), 0 0 60px rgba(131, 56, 236, 0.2);
+    opacity: 0.7;
+  }
+  50% { 
+    box-shadow: 0 0 60px rgba(255, 0, 110, 0.8), 0 0 100px rgba(131, 56, 236, 0.5);
+    opacity: 1;
+  }
+}
+
+@keyframes heart-pulse-slow {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.05); }
+  50% { transform: scale(1.15); }
+  75% { transform: scale(1.08); }
+}
+
+/* JOURNEY PAGE - NEW BACKGROUND ANIMATIONS */
+@keyframes morph-blob-1 {
+  0%, 100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+  25% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+  50% { border-radius: 70% 30% 40% 60% / 30% 70% 60% 40%; }
+  75% { border-radius: 40% 70% 60% 30% / 70% 40% 30% 60%; }
+}
+
+@keyframes morph-blob-2 {
+  0%, 100% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+  25% { border-radius: 70% 30% 40% 60% / 60% 30% 60% 40%; }
+  50% { border-radius: 30% 70% 60% 40% / 40% 60% 30% 70%; }
+  75% { border-radius: 60% 40% 30% 70% / 70% 40% 60% 30%; }
+}
+
+@keyframes float-horizontal {
+  0%, 100% { transform: translateX(0px) translateY(0px); }
+  25% { transform: translateX(30px) translateY(-20px); }
+  50% { transform: translateX(0px) translateY(-40px); }
+  75% { transform: translateX(-30px) translateY(-20px); }
+}
+
+@keyframes float-diagonal {
+  0%, 100% { transform: translateX(0px) translateY(0px); }
+  25% { transform: translateX(-40px) translateY(20px); }
+  50% { transform: translateX(-20px) translateY(50px); }
+  75% { transform: translateX(30px) translateY(30px); }
+}
+
+@keyframes gradient-mesh-shift {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 100% 100%; }
+  100% { background-position: 0% 0%; }
+}
+
+@keyframes float-heart-journey {
+  0% { transform: translateY(0px) translateX(0px); opacity: 0.2; }
+  25% { transform: translateY(-80px) translateX(25px); opacity: 0.8; }
+  50% { transform: translateY(-150px) translateX(-20px); opacity: 1; }
+  75% { transform: translateY(-220px) translateX(30px); opacity: 0.6; }
+  100% { transform: translateY(-300px) translateX(0px); opacity: 0; }
+}
+
+@keyframes gentle-pulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}
+
+@keyframes rotate-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0px) translateX(0px); }
+  25% { transform: translateY(-20px) translateX(10px); }
+  50% { transform: translateY(-40px) translateX(-10px); }
+  75% { transform: translateY(-20px) translateX(10px); }
+}
+
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(255, 0, 110, 0.5); }
+  50% { box-shadow: 0 0 40px rgba(255, 0, 110, 0.8); }
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.1); }
+  50% { transform: scale(1.2); }
+  75% { transform: scale(1.1); }
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: -1000px 0; }
+  100% { background-position: 1000px 0; }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { text-shadow: 0 0 10px rgba(255, 0, 110, 0.5), 0 0 20px rgba(131, 56, 236, 0.3); }
+  50% { text-shadow: 0 0 20px rgba(255, 0, 110, 0.8), 0 0 40px rgba(131, 56, 236, 0.6); }
+}
+
+@keyframes float-rotate {
+  0% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-30px) rotate(180deg); }
+  100% { transform: translateY(0) rotate(360deg); }
+}
+
+@keyframes neon-flicker {
+  0%, 18%, 22%, 25%, 54%, 56%, 100% { text-shadow: 0 0 10px #ff006e, 0 0 20px #ff006e, 0 0 30px #8338ec; }
+  20%, 24%, 55% { text-shadow: 0 0 5px #ff006e; }
+}
+
+@keyframes bounce-in {
+  0% { transform: scale(0) translateY(100px); opacity: 0; }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1) translateY(0); opacity: 1; }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes slide-in-left {
+  from { transform: translateX(-100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slide-in-right {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes typewriter {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes rainbow-gradient {
+  0% { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(360deg); }
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(1deg); }
+  75% { transform: rotate(-1deg); }
+}
+
+@keyframes wobble {
+  0%, 100% { transform: translateX(0); }
+  15% { transform: translateX(-5px) rotate(-2deg); }
+  30% { transform: translateX(5px) rotate(2deg); }
+  45% { transform: translateX(-5px) rotate(-2deg); }
+  60% { transform: translateX(3px) rotate(1deg); }
+  75% { transform: translateX(-1px) rotate(-1deg); }
+}
+
+@keyframes jump {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes rotate-360 {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse-scale {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes color-pulse {
+  0%, 100% { color: #ff006e; }
+  25% { color: #8338ec; }
+  50% { color: #3a86ff; }
+  75% { color: #fb5607; }
+}
+
+@keyframes text-glow {
+  0%, 100% { text-shadow: 0 0 10px currentColor, 0 0 20px currentColor; }
+  50% { text-shadow: 0 0 20px currentColor, 0 0 40px currentColor, 0 0 60px currentColor; }
+}
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  body {
+    @apply transition-colors duration-300;
+  }
+}
